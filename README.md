@@ -1,4 +1,5 @@
 # Bike demand prediction · Washington, DC
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](YOUR_DEPLOYED_URL)
 
 How much better can we estimate daily Capital Bikeshare rentals than simply repeating yesterday’s count?
 
